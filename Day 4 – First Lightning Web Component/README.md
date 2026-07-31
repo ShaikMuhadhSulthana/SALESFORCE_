@@ -243,3 +243,58 @@ By completing this hands-on project, I learned:
 # 📌 Conclusion
 
 Successfully completed the Lightning Web Components (LWC) hands-on activities by creating reusable Salesforce components, implementing one-way data binding, handling user interactions through events, and building a simple Placement Dashboard. These activities provided a strong foundation in LWC development and prepared the project for future enhancements using Apex and dynamic Salesforce data.
+
+
+You can add the following section to your **README.md**:
+
+---
+
+## ❓ README Questions
+
+### 1. What is LWC?
+
+**Lightning Web Components (LWC)** is Salesforce's modern JavaScript framework for building fast, reusable, and lightweight user interface components. It uses standard web technologies such as **HTML, JavaScript, and CSS**, making component development efficient and maintainable.
+
+---
+
+### 2. What did you build?
+
+I built a **Placement Management System** using Lightning Web Components. The project includes:
+
+* A Placement Portal welcome page
+* Student details display using data binding
+* Button click event handling
+* Application status update functionality
+* A Placement Dashboard displaying placement-related information
+* A data binding demonstration showing automatic UI updates when JavaScript values change
+
+---
+
+### 3. Which file contains HTML?
+
+The **`placementHome.html`** file contains the HTML template. It defines the user interface and displays dynamic data using LWC data binding syntax.
+
+---
+
+### 4. Which file contains JavaScript?
+
+The **`placementHome.js`** file contains the JavaScript logic. It defines variables, methods, event handling, and the component's business logic.
+
+---
+
+### 5. What did you learn today?
+
+Today, I learned:
+
+* The fundamentals of Lightning Web Components (LWC)
+* The structure of an LWC component (`.html`, `.js`, and `.js-meta.xml`)
+* One-way data binding in LWC
+* Displaying dynamic data using JavaScript properties
+* Handling button click events using JavaScript methods
+* Updating the user interface dynamically
+* Creating and deploying Lightning Web Components using Salesforce CLI
+* Adding LWC components to Lightning App Builder
+
+
+
+
