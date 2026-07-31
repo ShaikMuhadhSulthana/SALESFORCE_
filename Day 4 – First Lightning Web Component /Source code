@@ -1,1 +1,279 @@
+Activity 1:
+
+placementHome.html
+
+<template>
+    <lightning-card title="Placement Portal">
+
+        <div class="slds-p-around_medium">
+
+            <h1>Welcome to Vishnu Placement Portal</h1>
+
+        </div>
+
+    </lightning-card>
+</template>
+
+
+
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+}
+
+placementHome.js-meta.xml
+<?xml version="1.0" encoding="UTF-8"?>
+
+<LightningComponentBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+
+    <apiVersion>64.0</apiVersion>
+
+    <isExposed>true</isExposed>
+
+    <targets>
+
+        <target>lightning__AppPage</target>
+
+        <target>lightning__HomePage</target>
+
+        <target>lightning__RecordPage</target>
+
+    </targets>
+
+</LightningComponentBundle>
+
+
+activity 2:
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Rahul';
+    rollNumber = '22B81A0501';
+    department = 'CSE';
+
+}
+
+placementHome.html
+
+<template>
+    <lightning-card title="Placement Portal">
+
+        <div class="slds-p-around_medium">
+
+            <h2>Welcome to Vishnu Placement Portal</h2>
+
+            <p><b>Student Name:</b> {studentName}</p>
+            <p><b>Roll Number:</b> {rollNumber}</p>
+            <p><b>Department:</b> {department}</p>
+
+        </div>
+
+    </lightning-card>
+</template>
+
+
+
+activity 3:
+
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Rahul';
+    rollNumber = '22B81A0501';
+    department = 'CSE';
+
+    message = '';
+
+    showMessage() {
+        this.message = 'Welcome to Salesforce Development';
+    }
+}
+
+
+placementHome.html
+
+<template>
+    <lightning-card title="Placement Portal">
+
+        <div class="slds-p-around_medium">
+
+            <h2>Welcome to Vishnu Placement Portal</h2>
+
+            <p><b>Student Name:</b> {studentName}</p>
+            <p><b>Roll Number:</b> {rollNumber}</p>
+            <p><b>Department:</b> {department}</p>
+
+            <br/>
+
+            <lightning-button
+                label="Show Welcome Message"
+                variant="brand"
+                onclick={showMessage}>
+            </lightning-button>
+
+            <br/><br/>
+
+            <p>{message}</p>
+
+        </div>
+
+    </lightning-card>
+</template>
+
+
+ACTIVITY 4:
+
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Shaik Muhadh Sulthana';
+    rollNumber = '22B81A0530';
+    department = 'Artificial Intelligence & Machine Learning';
+
+    status = 'Not Applied';
+
+    applyNow() {
+        this.status = 'Applied';
+    }
+}
+
+
+placementHome.html
+
+<template>
+    <lightning-card title="Placement Portal">
+
+        <div class="slds-p-around_medium">
+
+            <h2>Welcome to Vishnu Placement Portal</h2>
+
+            <p><b>Student Name:</b> {studentName}</p>
+            <p><b>Roll Number:</b> {rollNumber}</p>
+            <p><b>Department:</b> {department}</p>
+
+            <br/>
+
+            <p><b>Application Status:</b> {status}</p>
+
+            <br/>
+
+            <lightning-button
+                label="Apply Now"
+                variant="success"
+                onclick={applyNow}>
+            </lightning-button>
+
+        </div>
+
+    </lightning-card>
+</template>
+
+
+ACTIVITY 5:
+
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Shaik Muhadh Sulthana';
+    rollNumber = '22B81A0530';
+    department = 'Artificial Intelligence & Machine Learning';
+
+    placementStatus = 'Eligible';
+    companiesAvailable = 12;
+    applicationsSubmitted = 4;
+    interviewsScheduled = 2;
+}
+
+placementHome.html
+<template>
+
+    <lightning-card title="Placement Dashboard" icon-name="standard:people">
+
+        <div class="slds-p-around_medium">
+
+            <h1 class="slds-text-heading_large">
+                Welcome to Vishnu Placement Portal
+            </h1>
+
+            <br/>
+
+            <p><b>Student Name:</b> {studentName}</p>
+            <p><b>Roll Number:</b> {rollNumber}</p>
+            <p><b>Department:</b> {department}</p>
+
+            <hr/>
+
+            <p><b>Placement Status:</b> {placementStatus}</p>
+
+            <p><b>Companies Available:</b> {companiesAvailable}</p>
+
+            <p><b>Applications Submitted:</b> {applicationsSubmitted}</p>
+
+            <p><b>Interviews Scheduled:</b> {interviewsScheduled}</p>
+
+        </div>
+
+    </lightning-card>
+
+</template>
+
+Activity 06:
+
+placementHome.js
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Rahul';
+
+}
+
+placementHome.html
+
+<template>
+
+    <lightning-card title="Data Binding Demo" icon-name="standard:people">
+
+        <div class="slds-p-around_medium">
+
+            <h1 class="slds-text-heading_medium">
+                Data Binding Demo
+            </h1>
+
+            <br/>
+
+            <h2>Hello {studentName}</h2>
+
+        </div>
+
+    </lightning-card>
+
+</template>
+
+Now just Changing "placementHome.js"
+
+import { LightningElement } from 'lwc';
+
+export default class PlacementHome extends LightningElement {
+
+    studentName = 'Shaik Muhadh Sulthana';
+
+}
+
 
